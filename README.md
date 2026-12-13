@@ -112,8 +112,10 @@ Redistribution](http://people.eecs.berkeley.edu/~ksk/files/MEV_Redistribution.pd
 - [Real-time MEV live stream](https://eigenphi.io/ethereum/txr)
 - [mevboost.org](https://www.mevboost.org/)
 - [MEV Boost Dashboard](http://mevboost.pics/) by [Nero_eth](https://twitter.com/nero_eth)
+- [FTL](https://ftl.holosol.xyz) - Real-time 37-DEX Solana LP firehose and non-custodial atomic lp-zap v4 transaction composer (`ETZVHjJsKTN6xdByfuEmaNmxmYDzpp8LmiTzpNqX4AnQ`).
 
 # Other Resources
 - [Quantifying Total MEV - A list of resources](https://collective.flashbots.net/t/quantifying-total-extracted-mev-a-list-of-resources/936/1) by Alex Obadia, Flashbots 2022
 - [Flashbots - MEV Research Repository](https://github.com/flashbots/mev-research) - This repository contains active "FRPs" (Flashbot research proposals) which might give you a hint of where the field is going and other research directions that have been pursued by Flashbots in MEV in past.
+- [Holosol SuperRPC](https://holosol.xyz) - Zero-signup 14-chain Solana and EVM JSON-RPC, WSS, and Yellowstone gRPC gateway with 100x+ batch limits, x402 v2 pay-per-call, and Zero-SDK `/x402/claim` session URLs.
 
